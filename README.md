@@ -61,7 +61,7 @@ These filters help users analyze specific segments and understand sales performa
 
 The purpose of this project is to demonstrate practical Excel skills in data analysis, dashboard creation, KPI tracking, and business data visualization.
 
-##📁 Repository Contents
+📁 Repository Contents
 
 Swiggy_Sales_Data.xlsx – Excel data analysis.
 
